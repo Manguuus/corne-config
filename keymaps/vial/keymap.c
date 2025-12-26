@@ -24,7 +24,7 @@ uint16_t get_tapping_term(uint16_t keycode, keyrecord_t *record) {
             return TAPPING_TERM;
     }
 }
-bool get_permissive_hold(uint16_t keycode, keyrecord_t *record) {
+/*bool get_permissive_hold(uint16_t keycode, keyrecord_t *record) {
     switch (keycode) {
         case SM(KC_C):
             return TRUE;
@@ -46,7 +46,7 @@ bool get_permissive_hold(uint16_t keycode, keyrecord_t *record) {
             // Do not select the hold action when another key is tapped.
             return false;
     }
-}
+}*/
 
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     
